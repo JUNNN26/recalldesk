@@ -1,0 +1,1 @@
+{"name":"recalldesk","version":"1.0.0","private":true,"description":"RecallDesk context reuse service for ContextCon hackathon — never solve the same ticket twice","main":"server.js","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=18"},"license":"MIT"}
